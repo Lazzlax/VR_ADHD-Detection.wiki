@@ -7,7 +7,7 @@
 
 ## Description
 
-[Edit Later] blablablablalbalblablalblala.
+This class contains methods to handle all types of controls in player view checking.
 
 ## Properties
 
