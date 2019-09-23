@@ -1,7 +1,7 @@
 [Edit later]
 # Class Diagram & Screen Flow 
 
-Scripts' Reference 
+# Scripts' Reference 
 + [[Ambient Controller]]
 + [[Bin Data Control]]
 + [[Bin Front Control]]
