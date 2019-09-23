@@ -1,7 +1,6 @@
 # Table of Contents
 
 - [Description](#description)
-- [Properties](#properties)
 - [Public Method](#public-method)
 
 ## Description
