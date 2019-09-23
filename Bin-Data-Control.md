@@ -15,8 +15,8 @@ This class contains methods to handle all types of controls in treating books th
 | TargetBook | Target book for this Bin. |
 | locationBin | Bin location. |
 | instructor | Reference for target book from right and left bin. |
-| spawnControl | Reference for BookSpawn. |
-| dataControl | Reference for GamePlayController. |
+| spawnControl | Reference for access list of books. |
+| dataControl | Reference for access data correct and incorrect books. |
 
 ## Private Methods
 
