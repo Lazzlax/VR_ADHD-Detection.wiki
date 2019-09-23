@@ -14,7 +14,7 @@ This class contains methods to handle all types of controls in player view check
 | Parameter | Description |
 | --- | --- |
 | gameControl | Reference for total time look at desk and not look at desk. |
-| lookDesk | Marker condition of player view direction. |
+| lookDesk | Condition marker of player view direction. |
 
 ## Public Method
 
