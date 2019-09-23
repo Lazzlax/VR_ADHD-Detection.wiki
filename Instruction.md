@@ -38,9 +38,9 @@
 | PrepareInstructionVoices | Fill the audio based on the target book into the instruction sequences. |
 | PlayInstructionSequence | This method will be called to play audio instruction sequences. |
 | PlayAudiosSequentially | This method will play audio in sequence automatically because the audio is divided. And will activate the instruction menu in hierarchy after the audio sequences is complete. |
-| GetClipFromColor | Method to get associated audio from the target book's color. **targetBook ** The variable to check color from target book. |
-| GetClipFromShape | Method to get associated audio from the target book's shape. **targetBook ** The variable to check shape from target book. |
-| GetClipFromLocation | Method to get associated audio from the target book's location. **targetBook ** The variable to check location from target book. |
+| GetClipFromColor | Method to get associated audio from the target book's color. **targetBook** The variable to check color from target book. |
+| GetClipFromShape | Method to get associated audio from the target book's shape. **targetBook** The variable to check shape from target book. |
+| GetClipFromLocation | Method to get associated audio from the target book's location. **targetBook** The variable to check location from target book. |
 | RepeatInstruction | MeMethod to repeat the instruction and inactivate the menu instruction. |
 | PlaySortingGame | Method to start playing the game and inactivate the instruction menu. |
 | PlayEnd | Method to play game end audio instruction of game over and activate the game over menu. |
