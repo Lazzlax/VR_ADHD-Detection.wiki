@@ -6,7 +6,7 @@
 
 ## Description
 
-[Edit Later] blablablablalbalblablalblala.
+This class contains methods to handle all types of ambient sound controls while the game is playing.
 
 ## Properties
 
