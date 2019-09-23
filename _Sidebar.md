@@ -1,4 +1,4 @@
-+ [[Home]]
+# [[Home]]
 <details>
 <summary>[[Script's Reference]]</summary>
 
