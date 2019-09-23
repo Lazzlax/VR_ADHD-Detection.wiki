@@ -6,7 +6,7 @@
 
 ## Description
 
-[Edit Later] blablablablalbalblablalblala.
+This class contains methods for handling all types of controls in treating books that enter the front bin.
 
 ## Properties
 
