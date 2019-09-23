@@ -6,7 +6,7 @@
 
 ## Description
 
-[Edit Later] blablablablalbalblablalblala.
+This class contains methods for handling all types of controls in collecting data and managing the game's course
 
 ## Properties
 
