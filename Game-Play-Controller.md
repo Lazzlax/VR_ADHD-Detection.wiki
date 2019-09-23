@@ -18,17 +18,17 @@ This class contains methods for handling all types of controls in collecting dat
 | playerView | Player view GameObject on camera which will be turned off. |
 | maxCorrectRight | Maximum correct book right bin. |
 | maxCorrectLeft | Maximum correct book left bin. |
-| totalTime | Variabel to collect total time when user is playing this stage. |
-| totalTimeHoldBook | Variabel to collect total time when user is holding each book. |
-| totalTimeLookDesk | Variabel to collect total time when user is looking at desk. |
-| totalTimeLookNonDesk | Variabel to collect total time when user is looking not at desk. |
-| totalCorrectlyRight | Variabel to collect total correct books in the right bin on this stage. |
-| totalCorrectlyLeft | Variabel to collect total correct books in the left bin on this stage. |
-| totalCorrectlyFront | Variabel to collect total correct books in the front bin on this stage. |
-| totalIncorrectBook | Variabel to collect total incorrect books in each bin on this stage. |
-| totalInstructionRepeat | Variabel to collect total instruction repeats on this stage. |
-| completeAct | Marker action when game over. |
-| delayTime | Delay UI pop out when game over. |
+| totalTime | Total time when user is playing this stage. |
+| totalTimeHoldBook | Total time when user is holding each book. |
+| totalTimeLookDesk | Total time when user is looking at desk. |
+| totalTimeLookNonDesk | Total time when user is looking not at desk. |
+| totalCorrectlyRight | Total correct books in the right bin on this stage. |
+| totalCorrectlyLeft | Total correct books in the left bin on this stage. |
+| totalCorrectlyFront | Total correct books in the front bin on this stage. |
+| totalIncorrectBook | Total incorrect books in each bin on this stage. |
+| totalInstructionRepeat | Total instruction repeats on this stage. |
+| completeAct | Action marker when the game is over. |
+| delayTime | Delay for UI pop out when the game is over. |
 
 ## Public Method
 
