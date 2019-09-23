@@ -1,5 +1,5 @@
-# [[Home]]
-<details>
+### [[Home]]
+###<details>
 <summary>[[Script's Reference]]</summary>
 
 + [[Ambient Controller]]
