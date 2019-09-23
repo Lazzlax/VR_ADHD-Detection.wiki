@@ -14,9 +14,9 @@ This class contains methods for handling all types of controls in treating books
 | --- | --- |
 | _TargetBookRight | Target book for right bin. |
 | _TargetBookLeft | Target book for left bin. |
-| spawnControl | Reference for script BookSpawn. |
-| instructorr | Reference for script Instruction. |
-| dataCtrl | Reference for script GamePlayController. |
+| spawnControl | Reference for access list of books. |
+| instructorr | Reference for access attribute from target book. |
+| dataCtrl | Reference for access data correct and incorrect books. |
 
 ## Private Method
 
