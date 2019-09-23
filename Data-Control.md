@@ -6,7 +6,7 @@
 
 ## Description
 
-[Edit Later] blablablablalbalblablalblala.
+This class contains methods to handle all types of controls in entering data from the unity engine into phpmyadmin.
 
 ## Properties
 
