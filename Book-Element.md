@@ -6,7 +6,7 @@
 
 ## Description
 
-[Edit Later] blablablablalbalblablalblala.
+This class contains methods to handle all types of controls in treating books against collide objects.
 
 ## Properties
 
