@@ -1,9 +1,15 @@
 <details>
 <summary>[[Script's Reference]]</summary>
 
-+ [[Home]]
-    + [[Coding Style]]
-    + [[Manual]]
-+ markdown list 2
++ [[Ambient Controller]]
++ [[Bin Data Control]]
++ [[Bin Front Control]]
++ [[Book Element]]
++ [[Book Spawn]]
++ [[Data Control]]
++ [[Game Play Controller]]
++ [[Instruction]]
++ [[Player View Controller]]
++ [[UI Controller]]
 
 </details>
