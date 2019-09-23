@@ -1,4 +1,7 @@
 <details>
+
++[[Home]]
+
 <summary>[[Script's Reference]]</summary>
 
 + [[Ambient Controller]]
