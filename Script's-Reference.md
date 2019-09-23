@@ -1,5 +1,14 @@
 [Edit later]
-* Simple class diagram and screen flow chart
-* Script -> Class -> Method & Variables
-* What a function do, function's parameters or arguments, function returns
-* Example of code use
+# Class Diagram & Screen Flow 
+
+Scripts' Reference 
++ [[Ambient Controller]]
++ [[Bin Data Control]]
++ [[Bin Front Control]]
++ [[Book Element]]
++ [[Book Spawn]]
++ [[Data Control]]
++ [[Game Play Controller]]
++ [[Instruction]]
++ [[Player View Controller]]
++ [[UI Controller]]
