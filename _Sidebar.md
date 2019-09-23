@@ -1,6 +1,6 @@
-### [[Home]]
+* [[Home]]
 <details>
-<summary>### [[Script's Reference]]</summary>
+<summary>[[Script's Reference]]</summary>
 
 + [[Ambient Controller]]
 + [[Bin Data Control]]
