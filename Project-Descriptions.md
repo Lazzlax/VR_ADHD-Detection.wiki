@@ -4,7 +4,8 @@
 * [Installation Instructions](#installation-instructions)
 
 # Description
-* Attention Deficit Hyperactivity Disorder (ADHD) is a disorder characterized by a persistent pattern of
+
+Attention Deficit Hyperactivity Disorder (ADHD) is a disorder characterized by a persistent pattern of
 inattention and/or hyperactivity/impulsivity that occurs in academic, occupational, or social settings.
 Though the number of men having this disorder increases gradually all over the world, the treatment for
 ADHD is limited to stimulant medications or a cognitive behavioral treatment.
