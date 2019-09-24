@@ -82,7 +82,7 @@
 	$tot_TimeLookNonDesk	= $_POST['addTot_TimeLookNonDesk'];	// form field for total time when player not look at desk.
 	$tot_InstructionRepeat	= $_POST['addTot_InstructionRepeat'];	// form field for total player repeat the instruction.
 	
-	$sql = "INSERT INTO datatest (total_Time, total_BookCorrRight, total_BookCorrLeft, total_BookCorrFront, total_BookInCorr, total_TimeHoldBook, total_TimeLookDesk, total_TimeLookNonDesk, total_InstructionRepeat) 
+	$sql = "INSERT INTO playerdata (total_Time, total_BookCorrRight, total_BookCorrLeft, total_BookCorrFront, total_BookInCorr, total_TimeHoldBook, total_TimeLookDesk, total_TimeLookNonDesk, total_InstructionRepeat) 
 	VALUES ('$tot_Time','$tot_BookCorrRight','$tot_BookCorrLeft','$tot_BookCorrFront','$tot_BookInCorr','$tot_TimeHoldBook','$tot_TimeLookDesk','$tot_TimeLookNonDesk','$tot_InstructionRepeat')";
 	$result = mysqli_query($connect, $sql);
 ?>
