@@ -28,10 +28,12 @@
 * You may change the ambient sounds on the `AmbientController`gameobject, on script `AmbientController`, on variable `Clips`. <Image>
 
 # SQL Database
+
 * Please note that each columns on the SQL database represents only one player's data.
-* Create new **database** in `phpmyadmin` and name it `datacenter`
-* Then create new **table** in that database and name it `playerdata`
-* Go to `C:\xampp\htdocs`, create new folder and name it `PlayerDataCenter`
+* Create new **database** in `phpmyadmin` and name it `datacenter`.
+* Then create new **table** in that database and name it `playerdata`.
+* Go to `C:\xampp\htdocs`, create new folder and name it `PlayerDataCenter`.
+
 ## PlayerData Table
 
 | Parameter | Datatype |
@@ -49,7 +51,7 @@
 
 ## Script's
 
-### Create script with `php` language in folder `PlayerDataCenter` and name it `connection.php`
+### Create script with `php` language in folder `PlayerDataCenter` and name it `connection.php`.
 
 ```php
 <?php
@@ -63,7 +65,7 @@
 ```
 
 
-### And then create script for insert data from Unity into MySql
+### And then create script for insert data from Unity into MySql.
 
 ```php
 <?php
@@ -84,4 +86,4 @@
 	$result = mysqli_query($connect, $sql);
 ?>
 ```
-* Make sure that variable inside $_POST is same with form field on script [DataControl.cs](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Script/DataControl.cs)
+* Make sure that variable inside $_POST is same with form field on script [DataControl.cs](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Script/DataControl.cs).
