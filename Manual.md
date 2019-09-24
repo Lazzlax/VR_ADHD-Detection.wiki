@@ -28,8 +28,60 @@
 * You may change the ambient sounds on the `AmbientController`gameobject, on script `AmbientController`, on variable `Clips`. <Image>
 
 # SQL Database
-* Please note that each table on the SQL database represents only one player's data.
-## Table 
-## Store 
-## Read 
-## Export 
+* Please note that each columns on the SQL database represents only one player's data.
+* Create new **database** in `phpmyadmin` and name it `datacenter`
+* Then create new **table** in that database and name it `playerdata`
+* Go to `C:\xampp\htdocs`, create new folder and name it `PlayerDataCenter`
+## PlayerData Table
+
+| Parameter | Datatype |
+| --- | --- |
+| id_player | Integer `AutoIncrement` |
+| total_Time | Float |
+| total_BookCorrRight | Integer |
+| total_BookCorrLeft | Integer |
+| total_BookCorrFront| Integer |
+| total_BookInCorr | Integer |
+| total_TimeHoldBook | Float |
+| total_TimeLookDesk | Float |
+| total_TimeLookNonDesk | Float |
+| total_InstructionRepeat | Integer |
+
+## Script's
+
+### Create script with `php` language in folder `PlayerDataCenter` and name it `connection.php`
+
+```php
+<?php
+	$server = "localhost";	// Define the which server.
+	$username = "root";	// Define the username.
+	$password = "";		// Define the password.
+	$db = "datacenter";	// Define the Database.
+	
+	$connect = new mysqli($server, $username, $password, $db); // Create connection into phpmyadmin.
+?>
+```
+
+
+### And then create script for insert data from Unity into MySql
+
+```php
+<?php
+	include('connection.php'); // To send data with address from the connection.
+	
+	$tot_Time = $_POST['addTot_Time'];	                        // Form field for total time.
+	$tot_BookCorrRight	= $_POST['addTot_BookCorrRight'];	// Form field for total correctly book from right bin.
+	$tot_BookCorrLeft	= $_POST['addTot_BookCorrLeft'];	// Form field for total correctly book from left bin.
+	$tot_BookCorrFront	= $_POST['addTot_BookCorrFront'];	// Form field for total correctly book from front bin.
+	$tot_BookInCorr		= $_POST['addTot_BookInCorr'];		// Form field for total incorrectly book from each bin.
+	$tot_TimeHoldBook	= $_POST['addTot_TimeHoldBook'];	// Form field for total time when player holding each book.
+	$tot_TimeLookDesk	= $_POST['addTot_TimeLookDesk'];	// Form field for total time when player look at desk.
+	$tot_TimeLookNonDesk	= $_POST['addTot_TimeLookNonDesk'];	// form field for total time when player not look at desk.
+	$tot_InstructionRepeat	= $_POST['addTot_InstructionRepeat'];	// form field for total player repeat the instruction.
+	
+	$sql = "INSERT INTO datatest (total_Time, total_BookCorrRight, total_BookCorrLeft, total_BookCorrFront, total_BookInCorr, total_TimeHoldBook, total_TimeLookDesk, total_TimeLookNonDesk, total_InstructionRepeat) 
+	VALUES ('$tot_Time','$tot_BookCorrRight','$tot_BookCorrLeft','$tot_BookCorrFront','$tot_BookInCorr','$tot_TimeHoldBook','$tot_TimeLookDesk','$tot_TimeLookNonDesk','$tot_InstructionRepeat')";
+	$result = mysqli_query($connect, $sql);
+?>
+```
+* Make sure that variable inside $_POST is same with form field on script [DataControl.cs](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Script/DataControl.cs)
