@@ -6,7 +6,7 @@ This is a research project in psychology domain. We use sorting the book game to
 
 # List of contents
 * [[Project Descriptions]]
-* [[Scripts' Reference]]
+* [[Script's Reference]]
 * [[Manual]]
 * [[Coding Style]]
 * [[Other Documents]]
