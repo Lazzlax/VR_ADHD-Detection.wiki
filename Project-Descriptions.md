@@ -19,16 +19,29 @@ the treatment of ADHD in this paper
 
 # Requirement
 
+* Recommended Minimum Computer Specs
+
 | Hardware | Requirement|
 | --- | --- |
-| Processor | Intel i5-7600 |
-| RAM | 16 GB |
-| GPU | Nvidia 1060 VR Ready |
-| VRAM | 6 GB |
+| Processor | Intel® Core™ i5-4590 or AMD FX™ 8350, equivalent or better. |
+| RAM | 8 GB RAM or more |
+| GPU | NVIDIA® GeForce® GTX 1060 or AMD Radeon™ RX 480, equivalent or better. |
+| Operating System | Windows® 7 SP1, Windows® 8.1 or later, Windows® 10 |
+
+* VR Gear
+
+| Hardware |
+| --- |
+| [HTC Vive](https://www.vive.com/us/product/vive-virtual-reality-system/) |
+| [Oculus Rift S](https://www.oculus.com/rift-s/)|
 
 | Software | Requirement|
 | --- | --- |
-| Unity Engine | Ver.2019.1.11f1 or Higher|
+| Unity Engine | Ver 2019.1.11f1 or Higher|
+| OpenVrPlugin SDK  | Ver 1.7.15 |
+| PHP | Ver PHP 7.2.3 or Higher |
+| MySql | Ver 15.1 Distrib 10.1.31-MariaDB, for Win32 |
+
 
 # Installation Instructions
 
