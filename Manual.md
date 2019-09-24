@@ -87,4 +87,4 @@
 	$result = mysqli_query($connect, $sql);
 ?>
 ```
-* Make sure that variable inside $_POST is same with form field on script [DataControl.cs](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Script/DataControl.cs).
+* Make sure that variable inside `$_POST` is same with form field on script [DataControl.cs](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Script/DataControl.cs).
