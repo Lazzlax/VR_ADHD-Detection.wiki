@@ -28,6 +28,8 @@
 * You may change the ambient sounds on the `AmbientController`gameobject, on script `AmbientController`, on variable `Clips`. <Image>
 
 # SQL Database
+* Please note that each table on the SQL database represents only one player's data.
 ## Table 
-## Store data 
-## Read data
+## Store 
+## Read 
+## Export 
