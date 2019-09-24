@@ -14,19 +14,20 @@
 
 # How to Edit Parameters (developer) 
 ## Color
-1. You can change the list of colors that will be used to determine the book's color on `BookSpawnController` gameobject, on the script `BookSpawn`, on variable `ColorsOfBook` list as shown by the image below. <Image> 
-2. Use text `(string)` in Indonesia to fill the list. For example: "Merah, Hijau, Biru". Please be notified that changing the element need you to change the book templates and the `ShapesOfBook` list. <Image> 
+* You can change the list of colors that will be used to determine the book's color on `BookSpawnController` gameobject, on the script `BookSpawn`, on variable `ColorsOfBook` list as shown by the image below. <Image> 
+* Use text `(string)` in Indonesia to fill the list. For example: "Merah, Hijau, Biru". Please be notified that changing the element need you to change the book templates and the `ShapesOfBook` list. <Image> 
 ## Shape
-1. You can change the list of shapes that will be used to determine the book's shape on `BookSpawnController` gameobject, on the script `BookSpawn`, on variable `ShapesOfBook` list. <Image> 
-2. Use `sprites` to fill the list. For example "Persegi.png, Lingkaran.png, Segitiga.png". Please be notified that changing the element of the list make you change the book template and the `ColorsOfBook` list. <Image> 
+* You can change the list of shapes that will be used to determine the book's shape on `BookSpawnController` gameobject, on the script `BookSpawn`, on variable `ShapesOfBook` list. <Image> 
+* Use `sprites` to fill the list. For example "Persegi.png, Lingkaran.png, Segitiga.png". Please be notified that changing the element of the list make you change the book template and the `ColorsOfBook` list. <Image> 
 ## Number of Book Target 
-1. You can change the number of books the player need to completely sort on `GameplayController` gameobject, on the script `GameplayController`, on variable `MaxCorrectRight` and `MaxCorrectLeft`. <Image>
-2. The recommended target is 3 books for each bin. <Image>
+* You can change the number of books the player need to completely sort on `GameplayController` gameobject, on the script `GameplayController`, on variable `MaxCorrectRight` and `MaxCorrectLeft`. <Image>
+* The recommended target is 3 books for each bin. <Image>
 ## Voice 
-1. You may change the instruction voices on the `BookSpawnController`gameobject, on script `Instruction`, on variable `InstrcutionVoices`, `VoicesOfColor`, `VoicesOfShape`, `VoicesOfTargetLocation`. <Image> 
+* You may change the instruction voices on the `BookSpawnController`gameobject, on script `Instruction`, on variable `InstrcutionVoices`, `VoicesOfColor`, `VoicesOfShape`, `VoicesOfTargetLocation`. <Image> 
 ## Ambient 
-1. You may change the instruction voices on the `BookSpawnController`gameobject, on script `Instruction`, on variable `InstrcutionVoices`, `VoicesOfColor`, `VoicesOfShape`, `VoicesOfTargetLocation`. 
+* You may change the ambient sounds on the `AmbientController`gameobject, on script `AmbientController`, on variable `Clips`. <Image>
+
 # SQL Database
-Table 
-Store data 
-Read data
+## Table 
+## Store data 
+## Read data
