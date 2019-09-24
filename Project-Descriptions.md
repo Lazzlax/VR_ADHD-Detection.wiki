@@ -39,6 +39,7 @@ the treatment of ADHD in this paper
 | --- | --- |
 | Unity Engine | Ver 2019.1.11f1 or Higher|
 | OpenVrPlugin SDK  | Ver 1.7.15 |
+| VRTK | Ver 3.3.0 |
 | PHP | Ver PHP 7.2.3 or Higher |
 | MySql | Ver 15.1 Distrib 10.1.31-MariaDB, for Win32 |
 
