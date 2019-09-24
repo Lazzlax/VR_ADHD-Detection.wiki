@@ -51,7 +51,7 @@
 
 ## Script's
 
-### Create script with `php` language in folder `PlayerDataCenter` and name it `connection.php`.
+* Create script with `php` language in folder `PlayerDataCenter` and name it `connection.php`.
 
 ```php
 <?php
@@ -65,7 +65,7 @@
 ```
 
 
-### And then create script for insert data from Unity into MySql.
+* And then create script for insert data from Unity into MySql.
 
 ```php
 <?php
