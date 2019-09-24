@@ -1,6 +1,3 @@
-[Edit later]
-* Apply coding conventions, such as file organization, comments, naming conventions, programming practices, etc. 
-
 # Coding Style Guide
 
 A style guide for you to write a code for the project. 
