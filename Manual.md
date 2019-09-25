@@ -44,7 +44,7 @@
 # SQL Database
 
 * Please note that each columns on the SQL database represents only one player's data.
-* Please make sure the software version to used at [Project Description].
+* Please make sure the software version to used at [Project Descriptions].
 * Create new **database** in `phpmyadmin` and name it `datacenter`.
 * Then create new **table** in that database and name it `playerdata`.
 * Go to `C:\xampp\htdocs`, create new folder and name it `PlayerDataCenter`.
