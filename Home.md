@@ -10,4 +10,4 @@ This is a research project in psychology domain. We use sorting the book game to
 * [[Manual]]
 * [[Coding Style]]
 * [[Other Documents]]
-* [[Known Issues]]
+* [[Important]]
