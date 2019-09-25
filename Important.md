@@ -1,0 +1,1 @@
+Before you test the game, you must setup [Manual](#sql-database) at your local database.
