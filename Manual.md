@@ -44,6 +44,7 @@
 # SQL Database
 
 * Please note that each columns on the SQL database represents only one player's data.
+* Please make sure the software version to used at [Project Description].
 * Create new **database** in `phpmyadmin` and name it `datacenter`.
 * Then create new **table** in that database and name it `playerdata`.
 * Go to `C:\xampp\htdocs`, create new folder and name it `PlayerDataCenter`.
@@ -62,7 +63,7 @@
 | total_TimeLookNonDesk | Float |
 | total_InstructionRepeat | Integer |
 
-## Script's
+## Scripts
 * Create script with `php` language in folder `PlayerDataCenter` and name it `connection.php`.
 
 ```php
