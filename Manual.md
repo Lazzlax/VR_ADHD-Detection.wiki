@@ -99,5 +99,8 @@
 	$result = mysqli_query($connect, $sql);
 ?>
 ```
-* Make sure that variable inside `$_POST` is same with form field on script [DataControl.cs](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Script/DataControl.cs). 
+* Make sure that variable inside `$_POST` is same with form field on script [DataControl.cs]
+(https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Script/DataControl.cs). 
+* The scripts above and the `sql` database is included at folder [PlayerDataCenter](https://github.com/Lazzlax/VR_ADHD-Detection/tree/master/Assets/Wiki/PlayerDataCenter).
+
 ![SQL Database](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Wiki/SQL%20Database.png)
