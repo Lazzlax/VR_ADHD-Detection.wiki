@@ -77,7 +77,7 @@
 ```
 
 
-* And then create a script for insert data from Unity into MySql and name it `datainsert.php`.
+* And then create a script to insert data from Unity into MySql and name it `datainsert.php`.
 * This script name must be same with `URL` on script [DataControl.cs](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Script/DataControl.cs).
 
 ```php
