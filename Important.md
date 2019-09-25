@@ -1,1 +1,1 @@
-Before you test the game, you must setup [Manual](#sql-database) at your local database.
+Before you test the game, you must setup [[Manual]] SQL Database at your local database.
