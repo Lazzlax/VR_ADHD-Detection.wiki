@@ -1,2 +1,2 @@
 # Timeline
-* ![Player Setup](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Wiki/Timeline.xlsx)
+* There is contains the tasks that must be done and completed. It also contains information about available and unavailable assets. The timeline can be seen [**here**](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Wiki/Timeline.xlsx)
