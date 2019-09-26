@@ -1,5 +1,5 @@
 # How to Play (player)
-![Player Setup](https://trello-attachments.s3.amazonaws.com/5d6361fec6157a304be28118/5d8b23bc2d804481795d6e81/deebfa8e6729ed9e6c1ae5b4e50b9c71/player_setup.jpeg)
+![Player Setup](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Wiki/Andrean.jpg)
 ## Indonesia 
 1. Pastikan VR terpasang dengan baik. Cari tempat duduk yang rapi dan nyaman. 
 2. Tekan tombol play di Unity Editor untuk memulai permainan, tunggu beberapa waktu untuk menuju ke main menu. 
