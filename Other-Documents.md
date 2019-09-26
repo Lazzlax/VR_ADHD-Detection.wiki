@@ -1,8 +1,2 @@
 # Timeline
-* [Edit Later]
-
-# Version
-* [Edit Later]
-
-# Link etc
-* [Edit Later]
+* ![Player Setup](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Wiki/Timeline.xlsx)
