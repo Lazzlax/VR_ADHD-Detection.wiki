@@ -1,12 +1,11 @@
 # How to Play (player)
-
+![Player Setup](https://trello-attachments.s3.amazonaws.com/5d6361fec6157a304be28118/5d8b23bc2d804481795d6e81/deebfa8e6729ed9e6c1ae5b4e50b9c71/player_setup.jpeg)
 ## Indonesia 
 1. Pastikan VR terpasang dengan baik. Cari tempat duduk yang rapi dan nyaman. 
 2. Tekan tombol play di Unity Editor untuk memulai permainan, tunggu beberapa waktu untuk menuju ke main menu. 
 3. Pada main menu terdapat beberapa pilihan, diantaranya adalah: Setting, Play, atau Stage selection. Untuk sementara hanya dapat memilih play. 
 4. Saat memasuki game scene di stage Classroom, pertama anda akan mendengarkan instruksi yang diberikan. Kemudian akan keluar UI yang menanyakan apakah anda ingin mengulangi instruksi atau melanjutkan ke sorting buku. 
 5. Masukkan buku sesuai dengan suara instruksi. Semakin cepat dan fokus untuk memasukkan buku sesuai instruksi, maka permainan semakin cepat selesai. Permainan selesai saat pemain sudah memasukkan buku sesuai dengan target untuk setiap bin. 
-![Player Setup](https://trello-attachments.s3.amazonaws.com/5d6361fec6157a304be28118/5d8b23bc2d804481795d6e81/deebfa8e6729ed9e6c1ae5b4e50b9c71/player_setup.jpeg)
 ![Main Menu](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Wiki/Main%20Menu.png)
 
 ## English 
