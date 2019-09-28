@@ -16,7 +16,7 @@
 3. In main menu, there a choices, which are: Setting, Play, or Stage Selection. For now, only Play is working. 
 4. When entering the game scene in Classroom, first you will hear an instruction to sort the books. Then, a UI will be poped-out asking you either to repeat the instruction or start sorting the book. 
 5. Sort spawned books based on the instruction voice. The game is over when the player complete the quest from the instruction to sort the books on the requested bins. 
-6. Tutorial video is already at [here](https://www.youtube.com/watch?v=XiNYrXFM9Rc)
+6. Tutorial video How To Play is already at [here](https://www.youtube.com/watch?v=XiNYrXFM9Rc)
 
 ![GameOver](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Wiki/Game%20Over.png)
 
@@ -32,27 +32,27 @@
 ## Shape
 * You can change the list of shapes that will be used to determine the book's shape on `BookSpawnController` gameobject, on the script `BookSpawn`, on variable `ShapesOfBook` list. <Image> 
 * Use `sprites` to fill the list. For example "Persegi.png, Lingkaran.png, Segitiga.png". Please be notified that changing the element of the list make you change the book template and the `ColorsOfBook` list. 
-* Tutorial video for change the list of shapes is already at [here](https://www.youtube.com/watch?v=jVbWhbViseY)
+* Tutorial video to change the list of shapes is already at [here](https://www.youtube.com/watch?v=jVbWhbViseY)
 
 ![BookSpawn](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Wiki/BookSpawn.png)
 
 ## Number of TargetBook  
 * You can change the number of books the player need to completely sort on `GameplayController` gameobject, on the script `GameplayController`, on variable `MaxCorrectRight` and `MaxCorrectLeft`. <Image>
 * The recommended target is 3 books for each bin. 
-* Tutorial video for change the value of `MaxCorrectRight` and `MaxCorrectLeft` is already at [here](https://www.youtube.com/watch?v=WNgBvxzrXEo)
+* Tutorial video to change the value of `MaxCorrectRight` and `MaxCorrectLeft` is already at [here](https://www.youtube.com/watch?v=WNgBvxzrXEo)
 
 ![TargetBook](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Wiki/TargetBook.png)
 
 ## Voice 
 * You may change the instruction voices on the `BookSpawnController`gameobject, on script `Instruction`, on variable `InstrcutionVoices`, `VoicesOfColor`, `VoicesOfShape`, `VoicesOfTargetLocation`.
-* Tutorial video for change the audio instruction of colors is already at [here](https://www.youtube.com/watch?v=9GXM8HCqTUg)
-* Tutorial video for change the audio instruction of shapes is already at [here](https://www.youtube.com/watch?v=mMhbTKiy61U)
+* Tutorial video to change the audio instruction of colors is already at [here](https://www.youtube.com/watch?v=9GXM8HCqTUg)
+* Tutorial video to change the audio instruction of shapes is already at [here](https://www.youtube.com/watch?v=mMhbTKiy61U)
 
 ![Voices](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Wiki/Voices.png)
 
 ## Ambient 
 * You may change the ambient sounds on the `AmbientController`gameobject, on script `AmbientController`, on variable `Clips`. 
-* Tutorial video for change the ambient sounds is already at [here](https://www.youtube.com/watch?v=V47Dqq3x87c)
+* Tutorial video to change the ambient sounds is already at [here](https://www.youtube.com/watch?v=V47Dqq3x87c)
 
 ![AmbientController](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Wiki/AmbientController.png)
 
@@ -117,6 +117,6 @@
 ```
 * Make sure that variable inside `$_POST` is same with form field on script [DataControl.cs](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Script/DataControl.cs). 
 * The scripts above and the `sql` database is included at folder [PlayerDataCenter](https://github.com/Lazzlax/VR_ADHD-Detection/tree/master/Assets/Wiki/PlayerDataCenter).
-* Tutorial video for database setting is already at [here](https://www.youtube.com/watch?v=7bEKln0SkWg)
+* Tutorial video to database setting is already at [here](https://www.youtube.com/watch?v=7bEKln0SkWg)
 
 ![SQL Database](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Wiki/SQL%20Database.png)
