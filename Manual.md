@@ -25,7 +25,7 @@
 ## Color
 * You can change the list of colors that will be used to determine the book's color on `BookSpawnController` gameobject, on the script `BookSpawn`, on variable `ColorsOfBook` list as shown by the image below. 
 * Use text `(string)` in Indonesia to fill the list. For example: "Merah, Hijau, Biru". Please be notified that changing the element need you to change the book templates and the `ShapesOfBook` list. 
-* Tutorial video for change the list of colors is already at [here](https://www.youtube.com/watch?v=BngflCmjbio)
+* Tutorial video to change the list of colors is already at [here](https://www.youtube.com/watch?v=BngflCmjbio)
 
 ![BookSpawn](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Wiki/BookSpawn.png) 
 
