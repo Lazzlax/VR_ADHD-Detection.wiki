@@ -39,6 +39,8 @@
 ## Number of TargetBook  
 * You can change the number of books the player need to completely sort on `GameplayController` gameobject, on the script `GameplayController`, on variable `MaxCorrectRight` and `MaxCorrectLeft`. <Image>
 * The recommended target is 3 books for each bin. 
+* Tutorial video for change the value of `MaxCorrectRight` and `MaxCorrectLeft` is already at [here](https://www.youtube.com/watch?v=WNgBvxzrXEo)
+
 ![TargetBook](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Wiki/TargetBook.png)
 
 ## Voice 
