@@ -6,6 +6,8 @@
 3. Pada main menu terdapat beberapa pilihan, diantaranya adalah: Setting, Play, atau Stage selection. Untuk sementara hanya dapat memilih play. 
 4. Saat memasuki game scene di stage Classroom, pertama anda akan mendengarkan instruksi yang diberikan. Kemudian akan keluar UI yang menanyakan apakah anda ingin mengulangi instruksi atau melanjutkan ke sorting buku. 
 5. Masukkan buku sesuai dengan suara instruksi. Semakin cepat dan fokus untuk memasukkan buku sesuai instruksi, maka permainan semakin cepat selesai. Permainan selesai saat pemain sudah memasukkan buku sesuai dengan target untuk setiap bin. 
+6. Video tutorial dapat dilihat [disini](https://www.youtube.com/watch?v=XiNYrXFM9Rc)
+
 ![Main Menu](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Wiki/Main%20Menu.png)
 
 ## English 
@@ -14,6 +16,8 @@
 3. In main menu, there a choices, which are: Setting, Play, or Stage Selection. For now, only Play is working. 
 4. When entering the game scene in Classroom, first you will hear an instruction to sort the books. Then, a UI will be poped-out asking you either to repeat the instruction or start sorting the book. 
 5. Sort spawned books based on the instruction voice. The game is over when the player complete the quest from the instruction to sort the books on the requested bins. 
+6. Tutorial video is already at [here](https://www.youtube.com/watch?v=XiNYrXFM9Rc)
+
 ![GameOver](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Wiki/Game%20Over.png)
 
 # How to Edit Parameters (developer) 
@@ -21,11 +25,15 @@
 ## Color
 * You can change the list of colors that will be used to determine the book's color on `BookSpawnController` gameobject, on the script `BookSpawn`, on variable `ColorsOfBook` list as shown by the image below. 
 * Use text `(string)` in Indonesia to fill the list. For example: "Merah, Hijau, Biru". Please be notified that changing the element need you to change the book templates and the `ShapesOfBook` list. 
+* Tutorial video for change the list of colors is already at [here](https://www.youtube.com/watch?v=BngflCmjbio)
+
 ![BookSpawn](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Wiki/BookSpawn.png) 
 
 ## Shape
 * You can change the list of shapes that will be used to determine the book's shape on `BookSpawnController` gameobject, on the script `BookSpawn`, on variable `ShapesOfBook` list. <Image> 
 * Use `sprites` to fill the list. For example "Persegi.png, Lingkaran.png, Segitiga.png". Please be notified that changing the element of the list make you change the book template and the `ColorsOfBook` list. 
+* Tutorial video for change the list of shapes is already at [here](https://www.youtube.com/watch?v=jVbWhbViseY)
+
 ![BookSpawn](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Wiki/BookSpawn.png)
 
 ## Number of TargetBook  
@@ -35,10 +43,15 @@
 
 ## Voice 
 * You may change the instruction voices on the `BookSpawnController`gameobject, on script `Instruction`, on variable `InstrcutionVoices`, `VoicesOfColor`, `VoicesOfShape`, `VoicesOfTargetLocation`.
+* Tutorial video for change the audio instruction of colors is already at [here](https://www.youtube.com/watch?v=9GXM8HCqTUg)
+* Tutorial video for change the audio instruction of shapes is already at [here](https://www.youtube.com/watch?v=mMhbTKiy61U)
+
 ![Voices](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Wiki/Voices.png)
 
 ## Ambient 
 * You may change the ambient sounds on the `AmbientController`gameobject, on script `AmbientController`, on variable `Clips`. 
+* Tutorial video for change the ambient sounds is already at [here](https://www.youtube.com/watch?v=V47Dqq3x87c)
+
 ![AmbientController](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Wiki/AmbientController.png)
 
 # SQL Database
