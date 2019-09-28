@@ -6,8 +6,7 @@
 3. Pada main menu terdapat beberapa pilihan, diantaranya adalah: Setting, Play, atau Stage selection. Untuk sementara hanya dapat memilih play. 
 4. Saat memasuki game scene di stage Classroom, pertama anda akan mendengarkan instruksi yang diberikan. Kemudian akan keluar UI yang menanyakan apakah anda ingin mengulangi instruksi atau melanjutkan ke sorting buku. 
 5. Masukkan buku sesuai dengan suara instruksi. Semakin cepat dan fokus untuk memasukkan buku sesuai instruksi, maka permainan semakin cepat selesai. Permainan selesai saat pemain sudah memasukkan buku sesuai dengan target untuk setiap bin. 
-
-![How To Play](https://www.youtube.com/watch?v=XiNYrXFM9Rc)
+6. Video tutorial cara bermain dapat dilihat [disini](https://www.youtube.com/watch?v=XiNYrXFM9Rc)
 
 ![Main Menu](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Wiki/Main%20Menu.png)
 
