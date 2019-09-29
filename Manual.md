@@ -8,7 +8,6 @@
 5. Masukkan buku sesuai dengan suara instruksi. Semakin cepat dan fokus untuk memasukkan buku sesuai instruksi, maka permainan semakin cepat selesai. Permainan selesai saat pemain sudah memasukkan buku sesuai dengan target untuk setiap bin. 
 6. Video tutorial cara bermain dapat dilihat [disini](https://www.youtube.com/watch?v=XiNYrXFM9Rc)
 
-[![How To Play](http://img.youtube.com/vi/XiNYrXFM9Rc/0.jpg)](http://www.youtube.com/watch?v=XiNYrXFM9Rc "How To Play")
 ![Main Menu](https://github.com/Lazzlax/VR_ADHD-Detection/blob/master/Assets/Wiki/Main%20Menu.png)
 
 ## English 
